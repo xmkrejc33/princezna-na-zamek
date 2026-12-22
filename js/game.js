@@ -110,7 +110,7 @@ function satnik() {
     } else { if (podSaty(t)) delete k.saty; k[t] = id; }
     uloz(); Zvuk.dobre(); obnov();
   };
-  for (const id of ['saty_cervene', 'saty_ruzove', 'tricko', 'kalhoty', 'kratasy', 'sukne', 'bacurky', 'boty', 'zezlo', 'lahev']) {
+  for (const id of ['saty_cervene', 'saty_ruzove', 'tricko', 'mikina', 'kalhoty', 'kratasy', 'bacurky', 'boty', 'zezlo', 'lahev']) {
     const i = IMG[id].cloneNode(); i.alt = ''; i.draggable = false;
     const b = karty[id] = el('button', 'karta', i, el('span', '', OBLECKY[id].n)); b.type = 'button';
     /* klepnutí i přetažení */
